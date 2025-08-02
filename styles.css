@@ -1,0 +1,52 @@
+
+body {
+  margin: 0; padding: 0;
+  background: #FFEFEF;
+  color: #333;
+  font-family: 'Helvetica Neue', sans-serif;
+  overflow: hidden;
+}
+.carousel-container {
+  position: absolute;
+  width: 100%; height: 100%;
+  top: 0; left: 0;
+  perspective: 1000px;
+}
+.carousel {
+  width: 60vw; height: 60vh;
+  position: absolute; top: 20%; left: 50%;
+  transform-style: preserve-3d;
+  transform: translateX(-50%) rotateY(0deg);
+  animation: rotate 30s infinite linear;
+}
+.slide {
+  position: absolute;
+  width: 40vw; height: 40vh;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.9;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+.slide:nth-child(1) { transform: rotateY(0deg) translateZ(30vw); }
+.slide:nth-child(2) { transform: rotateY(45deg) translateZ(30vw); }
+.slide:nth-child(3) { transform: rotateY(90deg) translateZ(30vw); }
+.slide:nth-child(4) { transform: rotateY(135deg) translateZ(30vw); }
+.slide:nth-child(5) { transform: rotateY(180deg) translateZ(30vw); }
+.slide:nth-child(6) { transform: rotateY(225deg) translateZ(30vw); }
+.slide:nth-child(7) { transform: rotateY(270deg) translateZ(30vw); }
+.slide:nth-child(8) { transform: rotateY(315deg) translateZ(30vw); }
+@keyframes rotate {
+  from { transform: translateX(-50%) rotateY(0deg); }
+  to   { transform: translateX(-50%) rotateY(360deg); }
+}
+.message {
+  position: absolute;
+  bottom: 5%;
+  width: 90%;
+  text-align: center;
+  font-size: 2.5vw;
+  color: #B33951;
+  line-height: 1.3;
+}
+.bg-music { display: none; }
